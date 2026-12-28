@@ -1,0 +1,6 @@
+{
+  "name": "UstaBot",
+  "description": "O'zbek tilidagi aqlli yordamchi bot: suhbat, dasturlash, tarjima, rasm tahlili va veb-qidiruv.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

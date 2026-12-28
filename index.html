@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UstaBot — Aqlli yordamchi</title>
+    <meta
+      name="description"
+      content="O'zbek tilidagi aqlli yordamchi bot: suhbat, dasturlash, tarjima, rasm tahlili va veb-qidiruv."
+    />
+    <meta property="og:title" content="UstaBot — Aqlli yordamchi" />
+    <meta
+      property="og:description"
+      content="O'zbek tilidagi aqlli yordamchi bot: suhbat, dasturlash, tarjima, rasm tahlili va veb-qidiruv."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try {
+        var saved = localStorage.getItem('ustabot_theme');
+        if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-[#F7F8FA] dark:bg-[#0E1318] text-[#111820] dark:text-[#EDF1F4] antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
